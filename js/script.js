@@ -1,0 +1,138 @@
+const hum = document.querySelector('.hum')
+const menu = document.querySelector('.sp-nav')
+hum.addEventListener('click',() => {
+    hum.classList.toggle('active');
+    menu.classList.toggle('open');
+});
+
+
+window.addEventListener("load", () => {
+        setTimeout(() => {
+            document.querySelector(".hero").classList.add("show");
+    }, 3000);
+});
+
+// トップワークススライドショー
+const mainPhoto = document.querySelector(".main-photo");
+const thumbs = document.querySelectorAll(".thumbnails button");
+const dotsArea = document.querySelector(".dots");
+
+if (mainPhoto && dotsArea) {
+
+
+let current = 0;
+let timer;
+
+// 丸ポッチを作成
+thumbs.forEach((thumb, index) => {
+ const dot = document.createElement("button");
+
+ dot.addEventListener("click", () => {
+   showSlide(index);
+  });
+
+  dotsArea.appendChild(dot);
+});
+
+const dots = dotsArea.querySelectorAll("button");
+
+// 写真切り替
+function showSlide(index) {
+  current = (index + thumbs.length) % thumbs.length;
+
+  mainPhoto.classList.add("is-fade");
+
+  setTimeout(() => {
+    mainPhoto.src = thumbs[current].querySelector("img").src;
+
+    thumbs.forEach((thumb, i) => {
+      thumb.classList.toggle("active", i === current);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("active", i === current);
+    });
+
+    mainPhoto.classList.remove("is-fade");
+  }, 300);
+
+  restartTimer();
+}
+
+
+// function showSlide(index) {
+//   current = (index + thumbs.length) % thumbs.length;
+
+//   mainPhoto.src = thumbs[current].querySelector("img").src;
+
+//   thumbs.forEach((thumb, i) => {
+//    thumb.classList.toggle("active", i === current);
+//   });
+
+//   dots.forEach((dot, i) => {
+//    dot.classList.toggle("active", i === current);
+//   });
+
+//   restartTimer();
+// }
+
+
+// サムネイル
+thumbs.forEach((thumb, index) => {
+  thumb.addEventListener("click", () => {
+   showSlide(index);
+  });
+});
+
+// 自動再生
+function restartTimer() {
+  clearInterval(timer);
+
+  timer = setInterval(() => {
+   showSlide(current + 1);
+  }, 4000);
+}
+
+showSlide(0);
+}
+// 
+// 画面全体の画像や文字がスクロールでふわっと出てくる。
+
+const targets = document.querySelectorAll('.fade-in');
+
+const observer = new IntersectionObserver((entries) => {
+ entries.forEach(entry => {
+   if (entry.isIntersecting) {
+    entry.target.classList.add('show');
+    observer.unobserve(entry.target);
+   }
+  });
+}, {
+  threshold: 0.15
+});
+
+targets.forEach(target => {
+  observer.observe(target);
+});
+
+// メインワークスのPCスライド
+// $(function () {
+//   $(".pc-thumbnails").slick({
+//     centerMode: true,      // 真ん中をメインにする
+//     centerPadding: "25%",  // 左右に隣の画像をどれくらい見せるか
+//     slidesToShow: 1,       // 中央に1枚大きく表示
+//     autoplay: 5000,        // 自動再生
+//     autoplaySpeed: 3000,   // 3秒ごとに切り替え
+//     dots: true,            // 下のドット
+//     arrows: true           // 左右の矢印
+//   });
+// });
+// 丸カーソル
+const cursor = document.querySelector('.cursor');
+document.addEventListener('mousemove', (e) => {
+    cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+});
+document.querySelectorAll(' a, .galley-img').forEach((el) => {
+    el.addEventListener('mouseenter', () => cursor.classList.add('is-big'));
+    el.addEventListener('mouseleave', () => cursor.classList.remove('is-big'));
+});
