@@ -323,7 +323,7 @@ body {
 .yajirusi {
     display: flex;
     justify-content: flex-end;
-    padding-right: 50px;
+    padding-right: 15px;
     margin-bottom: 50px;
 }
 .yajirusi a {
@@ -449,7 +449,7 @@ body {
     font-size: 12px;
 } */
 .tools > p {
-    padding: 0 40px 40px;
+    padding: 0 20px 40px;
     font-size: 14px;
 }
 .tools-a,
@@ -579,6 +579,7 @@ footer {
 }
 .works-link {
     margin: 20px;
+    margin-bottom: 100px;
 }
 .sp-woks-title {
     font-size: 20px;
@@ -698,7 +699,7 @@ img.zoom {
 }
 .my-title-setumei {
     padding-top: 10px;
-    margin: 0 auto 5px 50px;
+    margin: 0 auto 5px 30px;
     font-size: 16px;
 }
 .my-box-three {
@@ -1121,7 +1122,7 @@ img.zoom {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 50px;
-        margin: 0 auto 50px;
+        margin: 0 auto 100px;
         column-gap: 60px;
         row-gap: 60px;
     }
@@ -1131,7 +1132,7 @@ img.zoom {
         gap: 50px;
         column-gap: 60px;
         row-gap: 60px;
-        margin: 0 auto 50px;
+        margin: 0 auto 100px;
     }
     .pc-w-box {
         background-color: rgba(255, 255, 255, 0.07);
@@ -1201,6 +1202,7 @@ img.zoom {
         width: 450px;
         margin-top: 10px;
         margin-bottom: 10px;
+        margin-left: 50px;
     }
     .sankaku-cont {
         position: relative;
