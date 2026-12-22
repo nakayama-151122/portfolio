@@ -7,9 +7,24 @@ hum.addEventListener('click',() => {
 
 
 window.addEventListener("load", () => {
-        setTimeout(() => {
-            document.querySelector(".hero").classList.add("show");
-    }, 3000);
+  const hero = document.querySelector(".hero");
+  const opening = document.querySelector(".opening");
+  if (!hero) return; // ヒーローがないページは何もしない
+  const page = location.pathname.split("/").pop() || "index.html";
+  const key = "heroSeen:" + page;
+  const seen = sessionStorage.getItem(key);
+  sessionStorage.setItem(key, "1");
+  if (seen) {
+    // 2回目以降：オープニングなし、ヒーローはすぐ表示
+    if (opening) opening.style.display = "none";
+    hero.classList.add("show", "instant");
+  } else if (opening) {
+    // 初回でオープニングがあるページ（index）
+    setTimeout(() => hero.classList.add("show"), 3000);
+  } else {
+    // 初回でオープニングがないページ（works・about）：すぐふわっと
+    hero.classList.add("show");
+  }
 });
 
 // トップワークススライドショー
@@ -132,7 +147,7 @@ const cursor = document.querySelector('.cursor');
 document.addEventListener('mousemove', (e) => {
     cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
 });
-document.querySelectorAll(' a, .galley-img').forEach((el) => {
+document.querySelectorAll(' a, .galley-img, .contact-copy').forEach((el) => {
     el.addEventListener('mouseenter', () => cursor.classList.add('is-big'));
     el.addEventListener('mouseleave', () => cursor.classList.remove('is-big'));
 });
@@ -171,3 +186,25 @@ if (lightbox) {
         if (e.key === 'Escape') lightbox.classList.remove('open');
     });
 }
+// home-わーくすのPCスライド。
+$(function () {
+  $(".pc-thumbnails").slick({
+    centerMode: true,      // 真ん中をメインにする
+    centerPadding: "25%",  // 左右に隣の画像をどれくらい見せるか
+    slidesToShow: 1,       // 中央に1枚大きく表示
+    autoplay: 5000,        // 自動再生
+    autoplaySpeed: 3000,   // 3秒ごとに切り替え
+    dots: true,            // 下のドット
+    arrows: true           // 左右の矢印
+  });
+});
+// tools-contactのリンク飛ばしがうまくいくかもしれないコード
+window.addEventListener("load", () => {
+  if (!location.hash) return;
+  const target = document.querySelector(location.hash);
+  if (!target) return;
+  const fix = () => target.scrollIntoView({ behavior: "instant" });
+  fix();
+  setTimeout(fix, 300);
+  setTimeout(fix, 1000);
+});
