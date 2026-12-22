@@ -19,7 +19,7 @@ window.addEventListener("load", () => {
         hero.classList.add("show", "instant");
     } else if (opening) {
         // 初回でオープニングがあるページ（index）
-        setTimeout(() => hero.classList.add("show"), 2700);
+        setTimeout(() => hero.classList.add("show"), 2600);
     } else {
         // 初回でオープニングがないページ（works・about）：すぐふわっと
         hero.classList.add("show");
