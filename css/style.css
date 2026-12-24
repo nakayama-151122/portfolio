@@ -20,6 +20,7 @@ body {
     font-family: "Montserrat", "Noto Sans Jp", sans-serif;
     color: #363131;
 }
+
 .name {
     margin-top: 30px;
     margin-left: 20px;
@@ -620,7 +621,7 @@ footer {
 .w-box .w-box-img {
     aspect-ratio: 4/3;
     padding: 20px;
-    background-color: #fff;
+    background-color: #fbfaf8;
     box-sizing: border-box;
 }
 .w-box .w-box-img img {
@@ -1005,6 +1006,7 @@ img.zoom {
         aspect-ratio: 1 / 1;
         background-color: #ddd9d2;
         border: 1px solid #cfc8d8;
+        border-radius: 10px;
         box-shadow: 0 4px 12px #85796da6;
         transition:
             transform 0.6s ease-out,
@@ -1015,6 +1017,7 @@ img.zoom {
         height: auto;
         aspect-ratio: auto;
         margin: 0;
+        
     }
     .tools-a-img p {
         margin: 0;
@@ -1425,7 +1428,7 @@ img.zoom {
     text-align: center;
     min-height: 150px; /* 左右の高さを揃える */
     box-sizing: border-box;
-    background: #f1eef5;
+    background: #ddd9d2;
     border-radius: 10px;
     padding: 16px 8px;
   }
@@ -1434,3 +1437,12 @@ img.zoom {
     width: auto;
   }
 }
+/* a{
+    transition: color .3s, opacity .3s;
+}
+ nav a:hover{ color: #78836b;}
+@media (hover: hover){
+    a:hover{ color: #78836b;}
+   
+    a:active{ color: #78836b;}
+} */
