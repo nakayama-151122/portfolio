@@ -71,21 +71,7 @@ if (mainPhoto && dotsArea) {
         restartTimer();
     }
 
-    // function showSlide(index) {
-    //   current = (index + thumbs.length) % thumbs.length;
-
-    //   mainPhoto.src = thumbs[current].querySelector("img").src;
-
-    //   thumbs.forEach((thumb, i) => {
-    //    thumb.classList.toggle("active", i === current);
-    //   });
-
-    //   dots.forEach((dot, i) => {
-    //    dot.classList.toggle("active", i === current);
-    //   });
-
-    //   restartTimer();
-    // }
+  
 
     // サムネイル
     thumbs.forEach((thumb, index) => {
@@ -128,18 +114,7 @@ targets.forEach((target) => {
     observer.observe(target);
 });
 
-// メインワークスのPCスライド
-// $(function () {
-//   $(".pc-thumbnails").slick({
-//     centerMode: true,      // 真ん中をメインにする
-//     centerPadding: "25%",  // 左右に隣の画像をどれくらい見せるか
-//     slidesToShow: 1,       // 中央に1枚大きく表示
-//     autoplay: 5000,        // 自動再生
-//     autoplaySpeed: 3000,   // 3秒ごとに切り替え
-//     dots: true,            // 下のドット
-//     arrows: true           // 左右の矢印
-//   });
-// });
+
 // 丸カーソル
 const cursor = document.querySelector(".cursor");
 document.addEventListener("mousemove", (e) => {
@@ -187,15 +162,28 @@ if (lightbox) {
 // home-わーくすのPCスライド。
 $(function () {
     $(".pc-thumbnails").slick({
-        centerMode: true, // 真ん中をメインにする
-        centerPadding: "25%", // 左右に隣の画像をどれくらい見せるか
-        slidesToShow: 1, // 中央に1枚大きく表示
-        autoplay: 5000, // 自動再生
-        autoplaySpeed: 3000, // 3秒ごとに切り替え
-        dots: true, // 下のドット
-        arrows: true, // 左右の矢印
+        variableWidth: true,   // 画像の元の形で並べる
+        slidesToShow: 6,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 0,      // 止まらず流れる
+        speed: 4000,           // 大きいほどゆっくり
+        cssEase: "linear",
+        arrows: false,
+        dots: false,
+        pauseOnHover: false,
+        pauseOnFocus: false,
     });
 });
+$(window).on("load", function () {
+    $(".pc-thumbnails").slick("setPosition");
+});
+
+$(".pc-thumbnails").on("beforeChange", function (e, slick, current) {
+    const width = $(slick.$slides[current]).outerWidth(true);
+    slick.options.speed = width * 12; // 大きいほどゆっくり
+});
+
 // tools-contactのリンク飛ばしがうまくいくかもしれないコード
 window.addEventListener("load", () => {
     if (!location.hash) return;
@@ -206,3 +194,17 @@ window.addEventListener("load", () => {
     setTimeout(fix, 300);
     setTimeout(fix, 1000);
 });
+const hero = document.querySelector('.hero');
+if (hero) {
+  const start = () => document.body.classList.add('hero-ready');
+  const match = getComputedStyle(hero).backgroundImage.match(/url\("(.+?)"\)/);
+  if (match) {
+    const img = new Image();
+    img.onload = start;
+    img.onerror = start;
+    img.src = match[1];
+  } else {
+    start();
+  }
+  setTimeout(start, 3000);
+}

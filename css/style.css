@@ -24,7 +24,7 @@ body {
 .name {
     margin-top: 30px;
     margin-left: 20px;
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 400;
 }
 /* 全体の画像文字がスクロールでふわっと */
@@ -260,9 +260,14 @@ body {
 .works {
     margin: 0 20px;
 }
-.works p {
-    margin: 10px 0 20px 25px;
+.works-name-kome{
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
 }
+
 .main-slider {
     position: relative;
     width: 100%;
@@ -278,7 +283,7 @@ body {
     width: 100%;
     aspect-ratio: 1/1;
     object-fit: contain;
-    background-color: #fff;
+    background-color:  #fbfaf8;
     display: block;
 }
 .thumbnails {
@@ -376,14 +381,15 @@ body {
     line-height: 1.7em;
 }
 .about-pro h3 {
-    margin: 30px auto 10px 20px;
-    font-weight: 400;
+    margin: 30px auto 20px 20px;
+    font-weight: 500;
+    font-size: 20px;
 }
 .about-pro img {
     display: block;
     width: 150px;
     height: 150px;
-    margin: 20px 0 20px 30px;
+    margin: 20px  70px 30px;
     object-fit: cover;
 }
 .about-pro table {
@@ -453,24 +459,19 @@ body {
     padding: 0 20px 40px;
     font-size: 14px;
 }
-/* .tools-a,
-.tools-b {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-    align-items: start; /* 上でそろえる */
-}
+
 .tools-b {
     margin-top: 20px;
     padding-top: 20px;
     padding-bottom: 50px;
-    border-top: 1px solid #363131; /* スマホの横線はそのまま残す */
+    * スマホの横線はそのまま残す */
 } */
 .tools-a-img {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+    
 }
 .tools-a-img img {
     width: 70%;
@@ -478,6 +479,7 @@ body {
     height: auto;
     aspect-ratio: auto;
     margin: 0;
+    
 }
 .tools-a-img p {
     margin: 6px 0 0;
@@ -583,7 +585,7 @@ footer {
     margin-bottom: 100px;
 }
 .sp-woks-title {
-    font-size: 20px;
+    
     position: absolute;
     top: 45%;
     left: 10%;
@@ -591,7 +593,7 @@ footer {
     font-weight: 500;
 }
 .works-link h2 {
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 400;
     margin: 10px 20px;
     border-bottom: 1px solid #363131;
@@ -600,9 +602,11 @@ footer {
     margin-left: 20px;
 }
 .works-minikome {
-    font-size: 13px;
-    margin: 20px 0 30px 20px;
-    font-size: 500;
+    font-size: 18px;
+    margin-top: 20px ;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    font-weight: 500;
 }
 .works-contaner {
     width: fit-content;
@@ -632,22 +636,25 @@ footer {
 }
 .w-box .works-link-title {
     margin: 0;
-    padding: 24px 24px 10px;
+    padding: 24px 24px 20px;
     text-align: center;
-    font-size: 15px;
+    font-size: 18px;
     color: #333;
-    font-weight: 500;
-}
-.w-box .pc-works-kome {
-    margin: 0;
-    padding: 0 24px 30px;
-    font-size: 12px;
-    letter-spacing: 0.01em;
-    color: #444;
+    font-weight: 600;
 }
 .pc-works-kome {
-    font-size: 12px;
+    margin-bottom: 30px;
+    color: #444;
+}
+.pc-w-kome-t {
+    font-size: 14px;
     letter-spacing: 0.01em;
+    font-weight: 600;
+    padding-left: 20px;
+}
+.pc-w-kome-t-item{
+    font-size: 12px;
+    padding: 0 20px 10px;
 }
 /* 画面が拡大する機能 */
 img.zoom {
@@ -683,24 +690,25 @@ img.zoom {
     margin: 20px;
 }
 .about-about-link h2 {
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 400;
-    margin: 10px 20px 10px;
+    margin: 20px 20px 10px;
     border-bottom: 1px solid #363131;
 }
 .about-link .my-title {
-    padding-top: 10px;
-    font-size: 18px;
-    font-weight: 500;
-    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 20px;
 }
 .about-link .my-title-kome {
     font-size: 12px;
-    margin-left: 30px;
+    margin-left: 20px;
 }
 .my-title-setumei {
     padding-top: 10px;
-    margin: 0 auto 5px 30px;
+    margin-left: 20px;
+    margin-bottom: 40px;
     font-size: 16px;
 }
 .my-box-three {
@@ -713,12 +721,12 @@ img.zoom {
 }
 .my-box-three p {
     font-size: 14px;
-    margin: 5px 20px 0;
+    margin: 5px 20px 10px;
 }
 .about-pro-link h3 {
-    padding-top: 30px;
-    font-size: 18px;
-    font-weight: 500;
+    padding-top: 40px;
+    font-size: 20px;
+    font-weight: 600;
     margin-left: 20px;
 }
 .pro-kome {
@@ -727,10 +735,10 @@ img.zoom {
 .profi-conte img {
     width: 150px;
     height: 150px;
-    margin: 20px 0 20px 30px;
+    margin: 20px 50px 30px;
 }
 .profi-conte table {
-    margin: 20px auto;
+    margin: 20px auto ;
     border-spacing: 0;
     width: 350px;
 }
@@ -751,18 +759,18 @@ img.zoom {
     border-bottom: 1px solid #363131;
 }
 .interests {
-    margin: 30px 20px 50px 40px;
+    margin: 50px 20px 50px 40px;
 }
 .interests h3 {
-    font-size: 18px;
-    font-weight: 500;
+    font-size: 20px;
+    font-weight: 600;
 }
 .interests-kome {
     font-size: 12px;
 }
 .interests-setumei {
     margin: 20px 0;
-    font-size: 14px;
+    font-size: 16px;
 }
 .inter-title {
     font-size: 15px;
@@ -866,37 +874,24 @@ img.zoom {
     }
 
     /* works */
+    .works{
+        width: 1000px;
+    }
     .name {
-        font-size: 24px;
+        font-size: 30px;
     }
     .pc-galley {
         display: block;
+    }
+    .works-name-kome{
+        font-size: 20px;
     }
 
     .galley {
         display: none;
         margin: 40px auto;
     }
-    .pc-thumbnails-item {
-        padding: 0 1px;
-        transition:
-            transform 0.4s ease,
-            opacity 0.4s ease;
-        transform: scale(0.7);
-        opacity: 0.8;
-    }
-    .pc-thumbnails-item img {
-        width: 100%;
-        aspect-ratio: 4/3;
-        object-fit: contain;
-        display: block;
-    }
-    .pc-thumbnails .slick-center.pc-thumbnails-item {
-        transform: scale(1);
-        opacity: 1;
-        position: relative;
-        z-index: 2;
-    }
+   
     .pc-thumbnails .slick-list {
         padding-top: 40px !important;
         padding-bottom: 40px !important;
@@ -911,12 +906,13 @@ img.zoom {
         margin: 0 auto;
     }
     .about h2 {
-        margin-left: 30px;
+        margin-left: 40px;
     }
     .about-pro h3 {
-        margin-left: 60px;
-        margin-bottom: 20px;
+        margin-left: 40px;
+        margin-bottom: 10px;
         font-weight: 500;
+        font-size: 22px;
     }
     .about-cont {
         display: flex;
@@ -976,6 +972,9 @@ img.zoom {
         transform: translateX(4px);
      } */
     /* tools----------------- */
+    .tools{
+        width: 1000px;
+    }
     .tools-cont {
         display: flex;
         flex-direction: column;
@@ -1022,10 +1021,6 @@ img.zoom {
     .tools-a-img p {
         margin: 0;
         text-align: center;
-    }
-    .tools-a-img:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
     }
 
     .tools-b {
@@ -1107,11 +1102,11 @@ img.zoom {
         margin: 0 auto;
     }
     .works-link h2 {
-        font-size: 30px;
+        font-size: 33px;
         margin-top: 20px;
     }
     .works-link .works-minikome {
-        font-size: 16px;
+        font-size: 20px;
         margin-left: 20px;
     }
     .pc-works-kome {
@@ -1128,6 +1123,7 @@ img.zoom {
         margin: 0 auto 100px;
         column-gap: 60px;
         row-gap: 60px;
+         
     }
     .pc-w-conte2 {
         display: grid;
@@ -1144,20 +1140,23 @@ img.zoom {
         box-shadow: 0 4px 22 rgba(90, 70, 50, 0.18);
         padding: 30px;
         box-sizing: border-box;
-        transition:
-            transform 0.3s,
-            box-shadow 0.3s;
+        
     }
-    .pc-w-box:hover {
-        transform: translateY(-6px);
-        box-shadow: 0 14px 32px rgba(90, 70, 50, 0.2);
-    }
+    
+    
     .pc-w-box img {
         width: 100%;
         height: 230px;
         object-fit: contain;
         display: block;
         margin: 0 auto;
+        transition:
+            transform 0.3s,
+            box-shadow 0.3s;
+      
+    }
+    .pc-w-box img:hover{
+        transform: scale(1.02);
     }
     .pc-w-box {
         background-color: #f1ece5;
@@ -1192,12 +1191,12 @@ img.zoom {
         width: 1000px;
     }
     .about-about-link h2 {
-        font-size: 30px;
+        font-size: 34px;
     }
     .about-about-link .my-title {
-        font-size: 18px;
-        font-weight: 500;
-        margin-left: 50px;
+        font-size: 22px;
+        font-weight: 600;
+        margin-left: 20px;
         margin-top: 20px;
     }
     .about-about-link .my-title-setumei {
@@ -1205,7 +1204,7 @@ img.zoom {
         width: 450px;
         margin-top: 10px;
         margin-bottom: 10px;
-        margin-left: 50px;
+        margin-left: 20px;
     }
     .sankaku-cont {
         position: relative;
@@ -1223,7 +1222,7 @@ img.zoom {
     .about-about-link .my-title-kome {
         font-size: 12px;
         letter-spacing: 0.02em;
-        margin-left: 50px;
+        margin-left: 20px;
     }
     .my-box h3 {
         font-size: 18px;
@@ -1246,6 +1245,9 @@ img.zoom {
         height: 300px;
         padding-left: 40px;
         margin-top: 30px;
+    }
+    .about-pro-link h3{
+        font-size: 22px;
     }
     .profi-conte {
         display: flex;
@@ -1277,6 +1279,9 @@ img.zoom {
     }
     .interests-setumei {
         width: 550px;
+    }
+    .inter-sankaku h3{
+        font-size: 22px;
     }
     .inter-sankaku {
         position: relative;
@@ -1310,13 +1315,22 @@ img.zoom {
     .interests-4,
     .interests-5 {
         position: absolute;
+        overflow: hidden; 
     }
     .inter-box img {
         width: 100%;
         height: 100%;
         display: block;
         margin-bottom: 10px;
+        transition:
+            transform 0.3s,
+            box-shadow 0.3s;
+       
+        
     }
+     .inter-box img:hover{
+        transform: scale(1.02);
+     }
     .interests-1 {
         width: 50%;
         top: 2%;
@@ -1358,8 +1372,6 @@ img.zoom {
     }
     .inter-box img:hover {
         filter: brightness(1.2) contrast(1.04);
-        transform: translateY(-5px);
-        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
     }
 
     /* 画像をワイプする */
@@ -1437,12 +1449,18 @@ img.zoom {
     width: auto;
   }
 }
-/* a{
-    transition: color .3s, opacity .3s;
+
+ .hero{
+    animation-play-state: paused;
+ }
+ .hero-ready .hero{
+    animation-play-state: running;
+ }
+ /* pcホームワークススライド隙間なし */
+ .pc-thumbnails .slick-slide { margin: 0 6px; }
+.pc-thumbnails .slick-slide img {
+    height: 250px;
+    width: auto;
+    max-width: none; 
+    display: block;
 }
- nav a:hover{ color: #78836b;}
-@media (hover: hover){
-    a:hover{ color: #78836b;}
-   
-    a:active{ color: #78836b;}
-} */
